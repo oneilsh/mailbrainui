@@ -1,0 +1,5 @@
+{
+  "name": "Mailbrain",
+  "description": "Local-first email automation engine dashboard with LLM-powered classification and chat interface.",
+  "requestFramePermissions": []
+}
